@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Filter Example 2</title>
+</head>
+<body>
+  <script>
+    const names = ["Ali", "Saad", "Ayesha", "Hassan", "Amna", "Bilal"];
+
+    const namesWithA = names.filter(function(name) {
+      if (name.startsWith("A")) {
+        return true;   // keep names starting with A
+      } else {
+        return false;  // remove others
+      }
+    });
+
+    console.log("All Names:", names);
+    console.log("Names starting with A:", namesWithA);
+  </script>
+</body>
+</html>
